@@ -10,7 +10,6 @@ Farm diesel tanks to work with ADS, with a filler nozzle and uses ADS diesel fil
 
 
 **Known issues:**
-- 3 digit display maxes out at 999 on the larger tanks - tbc rejig the display to 4 and 5 digits on the larger tanks
 - Untested with Red Diesel mod.
 
 **Roadmap**
